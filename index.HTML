@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Evolusi Komputer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="snakeCanvas"></canvas>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <div class="deck" id="deck">
+
+    <section class="slide active" data-index="0">
+      <div class="slide-inner center">
+        <p class="eyebrow">Tugas Video</p>
+        <h1 class="hero-title">Evolusi Komputer</h1>
+        <p class="hero-subtitle">Script Tugas Video Pengantar Ilmu Komputer</p>
+        <p class="hook-text">Dosen Pengampu: Bu Mauliana</p>
+        <div class="id-card">
+          <div class="id-name">Ahmad Mumtazul K.</div>
+          <div class="id-nim">NIM: 261401076</div>
+        </div>
+        <p class="swipe-hint">Geser atau tekan → untuk mulai</p>
+      </div>
+    </section>
+
+    <section class="slide" data-index="1">
+      <div class="slide-inner center">
+        <p class="eyebrow">Presentasi</p>
+        <h1 class="hero-title">Evolusi Komputer</h1>
+        <p class="hero-subtitle">Dari Abakus ke AI</p>
+        <p class="hook-text">Pernah mikir gak, gimana ceritanya HP atau laptop di depan kita bisa secanggih sekarang?</p>
+        <p class="swipe-hint">Geser atau tekan → untuk mulai</p>
+      </div>
+    </section>
+
+    <section class="slide" data-index="2">
+      <div class="slide-inner">
+        <p class="eyebrow">Bagian 1</p>
+        <h2>Awal Mula</h2>
+        <p class="body-text">Perjalanannya panjang banget — dari alat hitung kuno, sampai mesin mekanik ciptaan seorang ilmuwan di abad ke-19.</p>
+        <div class="timeline-row">
+          <div class="timeline-item">
+            <div class="timeline-icon">🧮</div>
+            <div class="timeline-label">Abakus</div>
+            <div class="timeline-desc">Alat hitung kuno, cikal bakal komputasi manual</div>
+          </div>
+          <div class="timeline-arrow">→</div>
+          <div class="timeline-item">
+            <div class="timeline-icon">⚙️</div>
+            <div class="timeline-label">Mesin Analitik Babbage</div>
+            <div class="timeline-desc">Charles Babbage, abad ke-19</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-index="3">
+      <div class="slide-inner">
+        <p class="eyebrow">Bagian 2</p>
+        <h2>5 Lompatan Generasi Komputer</h2>
+        <p class="tap-hint">Ketuk tiap kartu untuk lihat detailnya</p>
+        <div class="gen-grid" id="genGrid">
+          <div class="gen-card" data-gen="1">
+            <div class="gen-number">Gen 1</div>
+            <div class="gen-title">Tabung Vakum</div>
+            <div class="gen-desc">Komputer raksasa berukuran satu ruangan, boros listrik.</div>
+          </div>
+          <div class="gen-card" data-gen="2">
+            <div class="gen-number">Gen 2</div>
+            <div class="gen-title">Transistor</div>
+            <div class="gen-desc">Makin ramping berkat ditemukannya transistor.</div>
+          </div>
+          <div class="gen-card" data-gen="3">
+            <div class="gen-number">Gen 3</div>
+            <div class="gen-title">Integrated Circuit</div>
+            <div class="gen-desc">Lahir IC yang bikin komponen makin ringkas.</div>
+          </div>
+          <div class="gen-card" data-gen="4">
+            <div class="gen-number">Gen 4</div>
+            <div class="gen-title">Mikroprosesor</div>
+            <div class="gen-desc">Era lahirnya PC dan laptop modern.</div>
+          </div>
+          <div class="gen-card" data-gen="5">
+            <div class="gen-number">Gen 5</div>
+            <div class="gen-title">AI & Quantum</div>
+            <div class="gen-desc">Era kita sekarang, didorong AI dan Quantum Computing.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-index="4">
+      <div class="slide-inner">
+        <p class="eyebrow">Bagian 3</p>
+        <h2>Hukum Moore</h2>
+        <p class="body-text">Gordon Moore memprediksi jumlah transistor dalam chip bakal berlipat ganda tiap dua tahun. Dengan simulasi seperti ini:</p>
+        <div class="moore-visual">
+          <div class="moore-bar-wrap"><div class="moore-bar" id="moorebar"></div></div>
+          <div class="moore-count" id="mooreCount">1</div>
+          <div class="moore-years" id="mooreYears">Tahun ke-0</div>
+        </div>
+        <div class="moore-buttons">
+          <button id="doubleBtn" class="cta-btn">Gandakan (2 Tahun →)</button>
+          <button id="resetMooreBtn" class="cta-btn-secondary">Reset</button>
+        </div>
+        <p class="body-text small">Efeknya: performa makin ngebut, ukuran makin kecil, harga makin terjangkau.</p>
+      </div>
+    </section>
+
+    <section class="slide" data-index="5">
+      <div class="slide-inner">
+        <p class="eyebrow">Bagian 4</p>
+        <h2>Dari Mainframe ke Genggaman</h2>
+        <div class="compare-grid">
+          <div class="compare-card">
+            <div class="compare-heading">Dulu</div>
+            <ul>
+              <li>Mainframe, cuma dimiliki instansi besar</li>
+              <li>Akses terbatas dan mahal</li>
+              <li>Proses data lambat</li>
+            </ul>
+          </div>
+          <div class="compare-card highlight">
+            <div class="compare-heading">Sekarang</div>
+            <ul>
+              <li>Cloud & AI, instan di genggaman</li>
+              <li>Siapa saja bisa akses</li>
+              <li>Kerjaan jadi makin efisien</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout">⚠️ Tantangan baru: privasi data</div>
+      </div>
+    </section>
+
+    <section class="slide" data-index="6">
+      <div class="slide-inner center">
+        <h2>Jadi, perkembangan teknologi terjadi sangat cepat dan bersifat eksponensial</h2>
+        <p class="body-text">Kita jangan takut terhadap perkembangan ini, tapi takutlah terhadap ketidakmampuan teknologi sekarang.</p>
+        <button id="restartBtn" class="cta-btn">Ulangi dari Awal</button>
+      </div>
+    </section>
+
+  </div>
+
+  <div class="nav-controls">
+    <button id="prevBtn" class="nav-btn" aria-label="Sebelumnya">‹</button>
+    <div class="dots" id="dots"></div>
+    <button id="nextBtn" class="nav-btn" aria-label="Berikutnya">›</button>
+  </div>
+  <div class="slide-counter" id="slideCounter">1 / 7</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
